@@ -1,0 +1,59 @@
+body {
+      font-family:
+        system-ui,
+        -apple-system,
+        "Segoe UI",
+        Roboto,
+        sans-serif;
+      background: #f8f9fa;
+      color: #1f2937;
+    }
+
+    button {
+      cursor: pointer;
+    }
+
+    button:disabled {
+      cursor: not-allowed;
+    }
+
+    .calendar-scroll::-webkit-scrollbar {
+      height: 6px;
+    }
+
+    .calendar-scroll::-webkit-scrollbar-thumb {
+      background: #d1d5db;
+      border-radius: 999px;
+    }
+    /* ================================================================
+       FLUIDEZ
+       ================================================================ */
+
+    /* Entrada suave das telas — aplicada só quando TROCA de página,
+       nunca durante a digitação/filtros (aí ficaria borrado). */
+    @keyframes entra {
+      from { opacity: 0; transform: translateY(10px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+
+    .entra {
+      animation: entra 0.22s ease-out both;
+    }
+
+    /* Barra do splash de carregamento (vai e volta enquanto o
+       servidor responde) */
+          100% { transform: translateX(220%); }
+    }
+
+
+    /* Rolagem suave ao trocar de tela */
+    html {
+      scroll-behavior: smooth;
+    }
+
+    /* Quem prefere menos movimento não vê nenhuma animação */
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto !important; }
+      .entra, [class*="animate-"] { animation: none !important; }
+      * { transition: none !important; }
+    }
