@@ -154,31 +154,3 @@ INSERT INTO salas (nome, bloco, piso, capacidade, descricao) VALUES
 INSERT INTO sala_equipamentos (sala_id, nome) VALUES
  (1,'Computadores'),(1,'Projetor'),(2,'Tripé'),
  (2,'Computador'),(2,'Projetor'),(2,'Caixa de som'),(2,'Ar condicionado'),(2,'Ventilador');
-
--- ===========================================================================
--- MIGRAÇÃO PARA BANCOS ANTIGOS (criados antes desta versão)
--- ---------------------------------------------------------------------------
--- Se o seu banco já existia antes desta versão, a tabela reservas não tem a
--- coluna "data_fim" (reserva de longa duração) — mas VOCÊ NÃO PRECISA FAZER
--- NADA: ao ligar o servidor (python app.py) ele cria a coluna sozinho.
---
--- Se quiser fazer à mão (phpMyAdmin → SQL, ou terminal mysql -u root -p):
---
---   ALTER TABLE reservas ADD COLUMN data_fim DATE NULL DEFAULT NULL AFTER data;
---
--- Reservas antigas ficam com data_fim = NULL e continuam valendo como
--- reserva de um dia só.
---
--- (Versões anteriores também criavam a coluna "usuario" de usuarios —
---  o servidor cuida disso do mesmo jeito, sem nenhum comando manual.)
---
--- Esta versão (2.4) também precisa das tabelas "turmas" e
--- "turma_docentes" — ao ligar o servidor (python app.py) elas são
--- criadas sozinhas em bancos antigos, sem nenhum comando manual.
--- A versão 2.5 ainda acrescenta colunas à tabela "turmas"
--- (professor_id, data_inicio, data_fim, alunos, sala_id) — também
--- criadas automaticamente ao ligar o servidor.
--- A versão 2.18 acrescenta "dias" e "reserva_id" à tabela "turmas"
--- (dias da semana da turma e a reserva longa que criou a turma).
--- Também é automático: nada a fazer no MySQL.
--- ===========================================================================
