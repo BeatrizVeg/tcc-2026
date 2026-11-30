@@ -6,8 +6,11 @@ Este projeto foi desenvolvido como Trabalho de Conclusão de Curso (TCC) do SENA
 
 Integrantes:
 Beatriz Vieira Veg
+
 João Trossini
+
 Maria Eduarda Medea
+
 Kauã Santana
 
 ---
