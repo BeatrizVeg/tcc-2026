@@ -37,10 +37,10 @@ Este projeto foi desenvolvido como Trabalho de Conclusão de Curso (TCC).
 
 | Camada | Tecnologia |
 |---|---|
-| Back-end | Python, Flask 3.0.3, Flask-Cors, Werkzeug |
-| Banco de dados | MySQL (ex.: XAMPP / phpMyAdmin) com `mysql-connector-python` |
-| Front-end | HTML, JavaScript puro (sem framework), Tailwind CSS compilado |
-| Ícones | Lucide |
+| Back-end | Python, Flask 3.0.3 |
+| Banco de dados | MySQL Workbench |
+| Front-end | HTML, JavaScript, Tailwind CSS compilado |
+| Ícones |
 
 ---
 
@@ -71,7 +71,6 @@ TCC_senai-2.16-troca-rapida/
     ├── verificar_banco.py      # Cria o banco e confere/corrige as tabelas
     ├── criar_admin.py          # Cria uma conta de administrador pelo terminal
     ├── requirements.txt
-    └── LEIA-ME.txt             # Histórico detalhado de versões e solução de problemas
 ```
 
 O tailwind.config.js gera o CSS do painel do professor. O painel do admin usa `admin.compilado.css` já pronto, por isso não precisa de recompilação.
