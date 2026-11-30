@@ -2,7 +2,13 @@
 
 Sistema web para reserva de salas e espaços do SENAI. Professores (docentes e coordenadores) solicitam o uso de salas, acompanham o status das solicitações e gerenciam suas turmas. A administração aprova ou recusa as solicitações, cadastra salas e usuários e acompanha a ocupação de tudo num painel com calendário e Gantt.
 
-Este projeto foi desenvolvido como Trabalho de Conclusão de Curso (TCC).
+Este projeto foi desenvolvido como Trabalho de Conclusão de Curso (TCC) do SENAI A. Jacob Lafer.
+
+Integrantes:
+Beatriz Vieira Veg
+João Trossini
+Maria Eduarda Medea
+Kauã Santana
 
 ---
 
